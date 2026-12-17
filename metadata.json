@@ -1,0 +1,6 @@
+{
+  "name": "Hadiyara — Spread Love with Gifts",
+  "description": "Luxury gifts, handbags, and fashion accessories storefront — Spread love with gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

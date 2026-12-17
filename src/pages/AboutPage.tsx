@@ -1,0 +1,82 @@
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import { LuxuryImage } from '../components/LuxuryImage';
+import { useStore } from '../contexts/StoreContext';
+
+export function AboutPage() {
+  const { settings } = useStore();
+
+  return (
+    <div>
+      <section className="border-b border-[#ECC8AE] bg-[#FDF6F0]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-6">
+            <p className="text-xs tracking-[0.2em] uppercase text-[#A65B45] font-medium mb-3">
+              {settings.brandTagline || 'Spread love with gifts'}
+            </p>
+            <h1 className="font-serif text-4xl sm:text-5xl text-[#0A0A0A] leading-tight mb-5">
+              {settings.storyHeadline}
+            </h1>
+            <p className="text-base text-[#4A4A4A] leading-relaxed mb-8">
+              {settings.storyText}
+            </p>
+            <Link
+              to="/shop"
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#C7765E] text-white text-xs font-medium tracking-[0.16em] uppercase hover:bg-[#0A0A0A]"
+            >
+              Explore Gift Collection
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+          <div className="lg:col-span-6 aspect-[4/3] border border-[#ECC8AE] overflow-hidden">
+            <LuxuryImage
+              src={settings.storyImageUrl}
+              alt="Hadiyara gift wrapping and craftsmanship studio"
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="shipping" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 space-y-10">
+        <div className="text-center max-w-2xl mx-auto">
+          <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
+            Hadiyara Promises
+          </p>
+          <h2 className="font-serif text-3xl sm:text-4xl text-[#0A0A0A]">
+            Craftsmanship, Gift Wrapping & Delivery
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="border border-[#ECC8AE] bg-white p-7">
+            <h3 className="font-serif text-2xl text-[#0A0A0A] mb-3">
+              Gift-Ready Keepsake Boxes
+            </h3>
+            <p className="text-sm text-[#4A4A4A] leading-relaxed">
+              Every handbag and accessory set arrives inside our signature peach blush & white presentation box, wrapped with your chosen satin ribbon and embossed gift card.
+            </p>
+          </div>
+
+          <div className="border border-[#ECC8AE] bg-white p-7">
+            <h3 className="font-serif text-2xl text-[#0A0A0A] mb-3">
+              Insured Express Shipping
+            </h3>
+            <p className="text-sm text-[#4A4A4A] leading-relaxed">
+              Orders above ₹{settings.freeShippingThreshold.toLocaleString('en-IN')} ship complimentary via insured courier within 2–4 business days across India.
+            </p>
+          </div>
+
+          <div className="border border-[#ECC8AE] bg-white p-7">
+            <h3 className="font-serif text-2xl text-[#0A0A0A] mb-3">
+              14-Day Easy Returns
+            </h3>
+            <p className="text-sm text-[#4A4A4A] leading-relaxed">
+              Unused gifts in original keepsake packaging and dust bags are eligible for complimentary doorstep pickup and full refund or shade exchange within 14 days.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
