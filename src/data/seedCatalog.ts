@@ -52,11 +52,10 @@ export const SEED_SETTINGS: StoreSettings = {
   brandName: 'Hadiyara',
   brandTagline: 'Spread love with gifts',
   customFontUrl: '',
-  announcementText:
-    'Spread Love with Gifts · Complimentary Signature Gift Wrapping & Express Shipping Over ₹18,000 · Code HADIYARA10',
-  heroHeadline: 'Spread love with gifts',
+  announcementText: 'FREE WORLDWIDE SHIPPING ON ALL ORDERS',
+  heroHeadline: 'Crafted with Tradition & Modern Style',
   heroSubheadline:
-    'Curated gift-ready leather handbags, silk accessories, and signature keepsake boxes — wrapped with terracotta ribbon and your personal note.',
+    "Hadiyara celebrates the beauty of Indian craftsmanship with a thoughtfully curated collection of stylish bags. From elegant ethnic bags and fashionable handbags to college companions, playful kids' bags and everyday essentials, every design brings together tradition, creativity and modern style.",
   heroImageUrl: HERO_CAMPAIGN_IMAGE,
   promoHeadline: 'The Celebration Keepsake Edit',
   promoSubheadline:
