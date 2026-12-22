@@ -106,14 +106,54 @@ export function Footer() {
             </div>
 
             <div className="col-span-2 sm:col-span-1">
-              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Hadiyara House</h4>
+              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Address</h4>
               <div className="space-y-2.5 text-sm text-white/75">
-                <p>{settings.atelierAddress || '14 Kala Ghoda Heritage Lane, Mumbai'}</p>
-                <p>{settings.supportEmail}</p>
-                <p>{settings.supportPhone || '+91 22 4890 3120'}</p>
-                <div className="pt-2 flex items-center gap-4 text-xs tracking-wider uppercase text-[#C7765E]">
-                  <a href="#instagram" onClick={(e) => e.preventDefault()} className="hover:text-[#ECC8AE]">Instagram</a>
-                  <a href="#pinterest" onClick={(e) => e.preventDefault()} className="hover:text-[#ECC8AE]">Pinterest</a>
+                <p className="leading-relaxed">
+                  52, Inside Hatipole,<br />
+                  Near Bheru Ji Mandir,<br />
+                  Udaipur, Rajasthan.
+                </p>
+                <p>
+                  <a
+                    href="mailto:Classicbags.help@gmail.com"
+                    className="hover:text-[#ECC8AE] transition-colors break-words"
+                  >
+                    Classicbags.help@gmail.com
+                  </a>
+                </p>
+                <p>
+                  <a
+                    href="tel:+916377506704"
+                    className="hover:text-[#ECC8AE] transition-colors"
+                  >
+                    +91 6377506704
+                  </a>
+                </p>
+                <div className="pt-2 flex flex-wrap items-center gap-4 text-xs tracking-wider uppercase text-[#C7765E]">
+                  <a
+                    href="https://www.instagram.com/hadiyaraofficial?fqnt=MTVxejZiMnBhNnBrdA%3D%3D&utm_source=qr"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#ECC8AE] transition-colors"
+                  >
+                    Instagram
+                  </a>
+                  <a
+                    href="https://chat.whatsapp.com/G9QAnXiLVWr0mIK3Tc1Tci"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 hover:text-[#ECC8AE] transition-colors"
+                  >
+                    <svg
+                      className="w-3.5 h-3.5 shrink-0"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path d="M12.03 2C6.5 2 2 6.46 2 11.97c0 1.98.58 3.9 1.68 5.54L2.5 22l4.64-1.2a10.03 10.03 0 0 0 4.89 1.27h.01c5.52 0 10.02-4.46 10.02-9.97C22.06 6.46 17.56 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-1.99 1.42-.5.08-1.14.11-1.84-.11-.42-.13-.97-.31-1.67-.61-2.94-1.26-4.86-4.23-5.01-4.43-.15-.2-1.2-1.58-1.2-3.02 0-1.44.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.18.3.78 1.28 1.68 2.08 1.16 1.02 2.13 1.34 2.43 1.49.3.15.47.12.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.07.12.07.7-.18 1.4Z" />
+                    </svg>
+                    WhatsApp
+                  </a>
                 </div>
               </div>
             </div>
