@@ -48,13 +48,13 @@ export function ContactPage() {
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
       <div className="max-w-2xl mb-12">
         <p className="text-xs tracking-[0.2em] uppercase text-[#A65B45] font-medium mb-2">
-          Hadiyara Gift Concierge
+          Hadiyara Concierge
         </p>
         <h1 className="font-serif text-4xl sm:text-5xl text-[#0A0A0A] mb-4">
-          Speak with Our Gifting Studio
+          Bagzone lifestyle
         </h1>
         <p className="text-sm sm:text-base text-[#4A4A4A] leading-relaxed">
-          Whether you are curating milestone corporate gift boxes, selecting wedding favours, or looking for shade advice, our gifting concierge replies within one business day.
+          Handcrafted bags, structured totes, backpacks, and signature crafted with care
         </p>
       </div>
 
@@ -63,9 +63,9 @@ export function ContactPage() {
           <div className="flex items-start gap-3.5">
             <MapPin className="w-5 h-5 text-[#C7765E] shrink-0 mt-0.5" />
             <div>
-              <h2 className="font-serif text-xl text-[#0A0A0A]">Flagship Studio</h2>
+              <h2 className="font-serif text-xl text-[#0A0A0A]">Address</h2>
               <p className="text-sm text-[#4A4A4A] mt-1">
-                {settings.atelierAddress || '14 Kala Ghoda Heritage Lane, Fort, Mumbai 400001'}
+                {settings.atelierAddress || '52, inside hatipole, near bheru ji mandir, udaipur(Raj.) 313001'}
               </p>
             </div>
           </div>
@@ -74,7 +74,7 @@ export function ContactPage() {
             <Mail className="w-5 h-5 text-[#C7765E] shrink-0 mt-0.5" />
             <div>
               <h2 className="font-serif text-xl text-[#0A0A0A]">Concierge Email</h2>
-              <p className="text-sm text-[#4A4A4A] mt-1">{settings.supportEmail}</p>
+              <p className="text-sm text-[#4A4A4A] mt-1">{Classicbags.help@gmail.coml}</p>
             </div>
           </div>
 
@@ -83,10 +83,10 @@ export function ContactPage() {
             <div>
               <h2 className="font-serif text-xl text-[#0A0A0A]">Telephone</h2>
               <p className="text-sm text-[#4A4A4A] mt-1">
-                {settings.supportPhone || '+91 22 4890 3120'}
+                {settings.supportPhone || '+91 6377506704'}
               </p>
               <p className="text-xs text-[#666666] mt-0.5">
-                Monday – Saturday, 10:30 AM – 7:30 PM IST
+                Monday – Saturday, 10:30 AM – 8:30 PM IST
               </p>
             </div>
           </div>
