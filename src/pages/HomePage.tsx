@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Gift, Ribbon, ShieldCheck, Star, Truck } from 'lucide-react';
+import { HeroSlider } from '../components/HeroSlider';
 import { LuxuryImage } from '../components/LuxuryImage';
 import { ProductCard } from '../components/ProductCard';
 import { useStore } from '../contexts/StoreContext';
@@ -20,59 +21,10 @@ export function HomePage() {
   const displayedNewArrivals =
     newArrivals.length > 0 ? newArrivals : publishedProducts.slice(0, 3);
 
-  const heroTitle =
-    settings.heroHeadline &&
-    settings.heroHeadline.trim().toLowerCase() !== 'spread love with gifts'
-      ? settings.heroHeadline
-      : 'Crafted with Tradition & Modern Style';
-
-  const heroIntro =
-    settings.heroSubheadline &&
-    !settings.heroSubheadline.startsWith('Curated gift-ready leather handbags')
-      ? settings.heroSubheadline
-      : "Hadiyara celebrates the beauty of Indian craftsmanship with a thoughtfully curated collection of stylish bags. From elegant ethnic bags and fashionable handbags to college companions, playful kids' bags and everyday essentials, every design brings together tradition, creativity and modern style.";
-
   return (
     <div>
-      {/* B. Hero Banner — Split Editorial Layout */}
-      <section className="border-b border-[#ECC8AE] bg-[#FDF6F0]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-stretch">
-          <div className="lg:col-span-5 px-6 sm:px-10 lg:px-12 py-14 lg:py-24 flex flex-col justify-center">
-            <p className="text-xs tracking-[0.22em] uppercase text-[#A65B45] font-semibold mb-4">
-              Indian Craftsmanship &amp; Modern Style
-            </p>
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[54px] leading-[1.08] font-medium text-[#0A0A0A] mb-5">
-              {heroTitle}
-            </h1>
-            <p className="text-[15px] sm:text-base text-[#4A4A4A] leading-[1.75] mb-8 max-w-lg">
-              {heroIntro}
-            </p>
-            <div className="flex flex-wrap items-center gap-4">
-              <Link
-                to="/shop"
-                className="px-7 py-3.5 bg-[#C7765E] text-white text-xs font-medium tracking-[0.16em] uppercase hover:bg-[#0A0A0A] transition-colors inline-flex items-center gap-2.5 whitespace-nowrap shrink-0"
-              >
-                SHOP NOW
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-              <a
-                href="#collections"
-                className="px-6 py-3.5 border border-[#0A0A0A] text-[#0A0A0A] text-xs font-medium tracking-[0.16em] uppercase hover:bg-[#ECC8AE]/50 transition-colors whitespace-nowrap shrink-0"
-              >
-                EXPLORE MORE
-              </a>
-            </div>
-          </div>
-
-          <div className="lg:col-span-7 min-h-[360px] lg:min-h-[600px] bg-[#ECC8AE]/30 overflow-hidden">
-            <LuxuryImage
-              src={settings.heroImageUrl}
-              alt="Hadiyara luxury handbags and keepsake gift boxes campaign"
-              className="w-full h-full object-cover object-center"
-            />
-          </div>
-        </div>
-      </section>
+      {/* B. Hero Slider — 6 Editorial Promotional Slides */}
+      <HeroSlider />
 
       {/* C. Shopping & Gifting Benefits */}
       <section className="border-b border-[#ECC8AE] bg-white">

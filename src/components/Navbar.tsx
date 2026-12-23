@@ -42,31 +42,31 @@ export function Navbar() {
         </div>
       )}
 
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-[68px] sm:h-[70px] flex items-center justify-between gap-2 sm:gap-8">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-[68px] sm:h-[70px] flex items-center justify-between gap-2 md:gap-4 lg:gap-8">
         {/* Zone 1: Original Logo + Brand Wordmark & Tagline */}
-        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0 min-w-0">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 lg:gap-3 shrink-0 min-w-0">
           <button
             type="button"
             onClick={() => setMobileMenuOpen(true)}
             aria-label="Open navigation menu"
-            className="md:hidden p-1.5 -ml-1 text-[#0A0A0A] hover:text-[#C7765E] cursor-pointer shrink-0"
+            className="lg:hidden p-1.5 -ml-1 text-[#0A0A0A] hover:text-[#C7765E] cursor-pointer shrink-0"
           >
             <Menu className="w-5 h-5" />
           </button>
           <Link
             to="/"
-            className="flex items-center gap-1.5 sm:gap-3 shrink-0 group"
+            className="flex items-center gap-1.5 sm:gap-2.5 lg:gap-3 shrink-0 group"
           >
             <img
               src="/src/assets/images/hadiyara-logo.png"
               alt="Hadiyara brand emblem"
-              className="h-7 sm:h-10 w-auto object-contain mix-blend-multiply shrink-0"
+              className="h-7 sm:h-9 lg:h-10 w-auto object-contain mix-blend-multiply shrink-0"
             />
             <span className="flex flex-col leading-none">
-              <span className="font-serif text-[17px] sm:text-[26px] tracking-[0.1em] sm:tracking-[0.14em] uppercase font-medium text-[#0A0A0A] whitespace-nowrap">
+              <span className="font-serif text-[17px] sm:text-xl lg:text-[26px] tracking-[0.1em] lg:tracking-[0.14em] uppercase font-medium text-[#0A0A0A] whitespace-nowrap">
                 {settings.brandName}
               </span>
-              <span className="text-[7.5px] sm:text-[9.5px] tracking-[0.13em] sm:tracking-[0.2em] uppercase text-[#A65B45] font-medium mt-0.5 sm:mt-1 whitespace-nowrap">
+              <span className="text-[7.5px] sm:text-[8.5px] lg:text-[9.5px] tracking-[0.13em] lg:tracking-[0.2em] uppercase text-[#A65B45] font-medium mt-0.5 lg:mt-1 whitespace-nowrap">
                 {(settings.brandTagline || 'Spread love with gifts').toUpperCase()}
               </span>
             </span>
@@ -74,7 +74,7 @@ export function Navbar() {
         </div>
 
         {/* Zone 2: Single-line Navigation */}
-        <nav className="hidden md:flex items-center gap-7" aria-label="Main Navigation">
+        <nav className="hidden lg:flex items-center gap-7" aria-label="Main Navigation">
           <Link to="/" className={navLinkClass(location.pathname === '/')}>
             Home
           </Link>
@@ -128,9 +128,9 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Navigation Drawer */}
+      {/* Mobile & Tablet Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="fixed inset-0 z-50 md:hidden flex">
+        <div className="fixed inset-0 z-50 lg:hidden flex">
           <div
             className="fixed inset-0 bg-[#0A0A0A]/45 backdrop-blur-xs"
             onClick={() => setMobileMenuOpen(false)}
