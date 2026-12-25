@@ -46,7 +46,7 @@ export function Footer() {
           {/* Newsletter Column */}
           <div className="lg:col-span-5">
             <p className="text-xs tracking-[0.18em] uppercase text-[#ECC8AE] mb-3">
-              {settings.brandTagline || 'Crafted Bags for Everyday Style'}
+              {settings.brandTagline || 'Spread love with love'}
             </p>
             <h3 className="font-serif text-3xl text-white mb-3">
               Join the Hadiyara Bag Club
@@ -168,7 +168,7 @@ export function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
           <p>
-            © {new Date().getFullYear()} {settings.brandName} · {settings.brandTagline || 'Crafted Bags for Everyday Style'}.{' '}
+            © {new Date().getFullYear()} {settings.brandName} · {settings.brandTagline || 'Spread love with love'}.{' '}
             <Link to="/terms" className="underline hover:text-[#ECC8AE]">
               Terms &amp; Conditions
             </Link>

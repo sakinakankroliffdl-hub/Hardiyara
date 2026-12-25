@@ -116,6 +116,29 @@ export function ContactPage() {
               </p>
             </div>
           </div>
+
+          <div className="pt-2 border-t border-[#ECC8AE]">
+            <div className="flex items-center justify-between mb-3">
+              <h2 className="font-serif text-lg text-[#0A0A0A]">Find Us on Map</h2>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=52+Inside+Hatipole+Near+Bheru+Ji+Mandir+Udaipur+Rajasthan+313001"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs uppercase tracking-wider text-[#A65B45] underline hover:text-[#0A0A0A]"
+              >
+                Open in Maps
+              </a>
+            </div>
+            <div className="w-full h-56 border border-[#ECC8AE] overflow-hidden bg-white">
+              <iframe
+                title="Hadiyara Store Location — Hatipole, Udaipur"
+                src="https://www.google.com/maps?q=52+Inside+Hatipole,+Near+Bheru+Ji+Mandir,+Udaipur,+Rajasthan+313001&output=embed"
+                className="w-full h-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
         </div>
 
         <div className="lg:col-span-7 border border-[#ECC8AE] bg-white p-7 sm:p-9">

@@ -12,7 +12,7 @@ export function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6">
             <p className="text-xs tracking-[0.2em] uppercase text-[#A65B45] font-medium mb-3">
-              {settings.brandTagline || 'Crafted Bags for Everyday Style'}
+              {settings.brandTagline || 'Spread love with love'}
             </p>
             <h1 className="font-serif text-4xl sm:text-5xl text-[#0A0A0A] leading-tight mb-5">
               {settings.storyHeadline}

@@ -350,17 +350,17 @@ export function ShopPage() {
       ) : displayedProducts.length === 0 ? (
         <div className="py-20 text-center border border-[#ECC8AE] bg-[#FDF6F0] mt-10 px-6">
           <h2 className="font-serif text-3xl text-[#0A0A0A] mb-2">
-            No matching gifts found
+            No matching bags found
           </h2>
           <p className="text-sm text-[#555555] mb-6">
-            Adjust your occasion, shade, category, or price filters to explore our full gift archive.
+            Adjust your style, shade, category, or price filters to explore our full bag collection.
           </p>
           <button
             type="button"
             onClick={clearFilters}
             className="px-6 py-3 bg-[#C7765E] text-white text-xs uppercase tracking-widest hover:bg-[#0A0A0A] cursor-pointer"
           >
-            View All Gifts
+            View All Bags
           </button>
         </div>
       ) : (
@@ -378,7 +378,7 @@ export function ShopPage() {
                 onClick={() => setVisibleCount((prev) => prev + 6)}
                 className="px-8 py-3.5 border border-[#0A0A0A] text-[#0A0A0A] text-xs font-medium tracking-[0.16em] uppercase hover:bg-[#C7765E] hover:border-[#C7765E] hover:text-white transition-colors cursor-pointer"
               >
-                Load More Gifts
+                Load More Bags
               </button>
             </div>
           )}

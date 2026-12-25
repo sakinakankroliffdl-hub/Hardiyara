@@ -67,7 +67,7 @@ export function Navbar() {
                 {settings.brandName}
               </span>
               <span className="text-[7.5px] sm:text-[8.5px] lg:text-[9.5px] tracking-[0.13em] lg:tracking-[0.2em] uppercase text-[#A65B45] font-medium mt-0.5 lg:mt-1 whitespace-nowrap">
-                {(settings.brandTagline || 'Crafted Bags for Everyday Style').toUpperCase()}
+                {(settings.brandTagline || 'Spread love with love').toUpperCase()}
               </span>
             </span>
           </Link>
@@ -149,7 +149,7 @@ export function Navbar() {
                       {settings.brandName}
                     </span>
                     <span className="text-[8px] tracking-[0.18em] uppercase text-[#A65B45] mt-1">
-                      {(settings.brandTagline || 'Crafted Bags for Everyday Style').toUpperCase()}
+                      {(settings.brandTagline || 'Spread love with love').toUpperCase()}
                     </span>
                   </div>
                 </div>
