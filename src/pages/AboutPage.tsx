@@ -12,7 +12,7 @@ export function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6">
             <p className="text-xs tracking-[0.2em] uppercase text-[#A65B45] font-medium mb-3">
-              {settings.brandTagline || 'Spread love with gifts'}
+              {settings.brandTagline || 'Crafted Bags for Everyday Style'}
             </p>
             <h1 className="font-serif text-4xl sm:text-5xl text-[#0A0A0A] leading-tight mb-5">
               {settings.storyHeadline}
@@ -24,14 +24,14 @@ export function AboutPage() {
               to="/shop"
               className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#C7765E] text-white text-xs font-medium tracking-[0.16em] uppercase hover:bg-[#0A0A0A]"
             >
-              Explore Gift Collection
+              Shop Bag Collection
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
           <div className="lg:col-span-6 aspect-[4/3] border border-[#ECC8AE] overflow-hidden">
             <LuxuryImage
               src={settings.storyImageUrl}
-              alt="Hadiyara gift wrapping and craftsmanship studio"
+              alt="Hadiyara handcrafted bags studio in Hatipole, Udaipur"
               className="w-full h-full object-cover"
             />
           </div>
@@ -44,17 +44,17 @@ export function AboutPage() {
             Hadiyara Promises
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#0A0A0A]">
-            Craftsmanship, Gift Wrapping & Delivery
+            Craftsmanship, Quality &amp; Delivery
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="border border-[#ECC8AE] bg-white p-7">
             <h3 className="font-serif text-2xl text-[#0A0A0A] mb-3">
-              Gift-Ready Keepsake Boxes
+              Durable Everyday Craft
             </h3>
             <p className="text-sm text-[#4A4A4A] leading-relaxed">
-              Every handbag and accessory set arrives inside our signature peach blush & white presentation box, wrapped with your chosen satin ribbon and embossed gift card.
+              Every tote bag, handbag, shoulder bag, and travel duffel is made with reinforced stitching, smooth zippers, and protective cotton dust bags.
             </p>
           </div>
 
@@ -63,7 +63,7 @@ export function AboutPage() {
               Insured Express Shipping
             </h3>
             <p className="text-sm text-[#4A4A4A] leading-relaxed">
-              Orders above ₹{settings.freeShippingThreshold.toLocaleString('en-IN')} ship complimentary via insured courier within 2–4 business days across India.
+              Orders above ₹{settings.freeShippingThreshold.toLocaleString('en-IN')} ship complimentary via insured courier across India within 3–6 business days.
             </p>
           </div>
 
@@ -72,7 +72,10 @@ export function AboutPage() {
               14-Day Easy Returns
             </h3>
             <p className="text-sm text-[#4A4A4A] leading-relaxed">
-              Unused gifts in original keepsake packaging and dust bags are eligible for complimentary doorstep pickup and full refund or shade exchange within 14 days.
+              Unused bags in original packaging and dust bags are eligible for easy pickup and full refund or shade exchange within 14 days. See our{' '}
+              <Link to="/terms" className="text-[#A65B45] underline">
+                Terms &amp; Conditions
+              </Link>.
             </p>
           </div>
         </div>

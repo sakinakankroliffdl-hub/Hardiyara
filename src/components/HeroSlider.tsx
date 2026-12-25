@@ -18,15 +18,15 @@ export interface HeroSlide {
 const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-1',
-    eyebrow: 'Hadiyara Signature · Premium Bags Online',
+    eyebrow: 'Hadiyara Signature · Buy Bags Online',
     badge: 'New Season Edit',
     heading: 'Buy Bags Online',
     description:
-      'Discover stylish and premium bags for every occasion. Shop your favourite bags online and upgrade your everyday style.',
+      'Discover stylish tote bags, women’s handbags, shoulder bags, crossbody slings, clutches, and travel bags crafted for everyday carry.',
     ctaLabel: 'SHOP NOW',
     ctaTo: '/shop',
-    image: '/src/assets/images/hadiyara_hero_gift_campaign_1797352910768.jpg',
-    alt: 'Buy bags online at Hadiyara featuring a terracotta stylish handbag and luxury keepsake box',
+    image: '/src/assets/images/bag_handbag_olive_1795428521096.jpg',
+    alt: 'Buy bags online at Hadiyara featuring a moss olive structured leather handbag',
     accentBg: 'from-[#FDF6F0] via-[#FFFFFF] to-[#F7E5D7]',
   },
   {

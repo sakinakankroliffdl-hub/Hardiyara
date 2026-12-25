@@ -98,16 +98,16 @@ export function CheckoutPage() {
     return (
       <div className="max-w-2xl mx-auto px-4 py-24 text-center">
         <h1 className="font-serif text-4xl text-[#0A0A0A] mb-3">
-          No gifts in your bag
+          No items in your bag
         </h1>
         <p className="text-sm text-[#555555] mb-8">
-          Select a handbag, accessory duo, or keepsake gift box before proceeding to checkout.
+          Select a tote bag, handbag, sling bag, or travel duffel before proceeding to checkout.
         </p>
         <Link
           to="/shop"
           className="px-7 py-3.5 bg-[#C7765E] text-white text-xs font-medium tracking-widest uppercase hover:bg-[#0A0A0A]"
         >
-          Browse Gift Collection
+          Browse Bag Collection
         </Link>
       </div>
     );
@@ -402,7 +402,7 @@ export function CheckoutPage() {
           <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
             Encrypted Checkout
           </p>
-          <h1 className="font-serif text-4xl text-[#0A0A0A]">Gift Delivery & Payment</h1>
+          <h1 className="font-serif text-4xl text-[#0A0A0A]">Delivery &amp; Payment</h1>
         </div>
         <span className="hidden sm:inline-flex items-center gap-1.5 text-xs text-[#4A4A4A]">
           <Lock className="w-3.5 h-3.5 text-[#C7765E]" />
@@ -793,8 +793,16 @@ export function CheckoutPage() {
               ? 'Processing Order...'
               : paymentMethod === 'RAZORPAY'
                 ? `Pay ${formatCurrency(totalAmount)} via Razorpay`
-                : `Confirm Gift Order · ${formatCurrency(totalAmount)}`}
+                : `Place Order · ${formatCurrency(totalAmount)}`}
           </button>
+
+          <p className="text-[11px] text-[#555555] text-center">
+            By placing your order, you agree to Hadiyara&apos;s{' '}
+            <Link to="/terms" className="text-[#A65B45] underline">
+              Terms &amp; Conditions
+            </Link>
+            .
+          </p>
 
           <p className="text-[11px] text-[#555555] flex items-center justify-center gap-1.5">
             <ShieldCheck className="w-3.5 h-3.5 text-[#C7765E]" />

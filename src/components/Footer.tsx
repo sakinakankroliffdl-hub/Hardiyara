@@ -28,13 +28,16 @@ export function Footer() {
         createdAt: serverTimestamp(),
       });
       setStatus('success');
-      setMessage('Thank you for joining the Hadiyara gifting circle.');
+      setMessage('Thank you for subscribing to Hadiyara updates.');
       setEmail('');
     } catch {
       setStatus('error');
       setMessage('Unable to subscribe right now. Please try again.');
     }
   };
+
+  const supportEmail = settings.supportEmail || 'sakinakankroliffdl@gmail.com';
+  const supportPhone = settings.supportPhone || '+91 6377506704';
 
   return (
     <footer className="bg-[#0A0A0A] text-white border-t border-[#222222]">
@@ -43,13 +46,13 @@ export function Footer() {
           {/* Newsletter Column */}
           <div className="lg:col-span-5">
             <p className="text-xs tracking-[0.18em] uppercase text-[#ECC8AE] mb-3">
-              {settings.brandTagline || 'Spread love with gifts'}
+              {settings.brandTagline || 'Crafted Bags for Everyday Style'}
             </p>
             <h3 className="font-serif text-3xl text-white mb-3">
-              Join the Hadiyara Gifting Circle
+              Join the Hadiyara Bag Club
             </h3>
             <p className="text-sm text-white/75 leading-relaxed mb-6 max-w-md">
-              Receive early invitations to limited keepsake boxes, seasonal leather releases, and complimentary monogramming events.
+              Get early access to new tote bags, handbags, crossbody slings, travel duffels, and seasonal drops from Udaipur.
             </p>
             <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-3 max-w-md">
               <input
@@ -84,41 +87,44 @@ export function Footer() {
           {/* Navigation Columns */}
           <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
             <div>
-              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Gifting & Bags</h4>
+              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Bag Categories</h4>
               <ul className="space-y-2.5 text-sm text-white/75">
-                <li><Link to="/shop" className="hover:text-[#ECC8AE] transition-colors">All Gifts & Bags</Link></li>
-                <li><Link to="/shop?category=gift-boxes" className="hover:text-[#ECC8AE] transition-colors">Gift Boxes</Link></li>
-                <li><Link to="/shop?category=fashion-accessories" className="hover:text-[#ECC8AE] transition-colors">Accessories & Duos</Link></li>
+                <li><Link to="/shop" className="hover:text-[#ECC8AE] transition-colors">All Bags</Link></li>
                 <li><Link to="/shop?category=tote-bags" className="hover:text-[#ECC8AE] transition-colors">Tote Bags</Link></li>
-                <li><Link to="/shop?category=clutches" className="hover:text-[#ECC8AE] transition-colors">Evening Clutches</Link></li>
+                <li><Link to="/shop?category=handbags" className="hover:text-[#ECC8AE] transition-colors">Handbags</Link></li>
+                <li><Link to="/shop?category=shoulder-bags" className="hover:text-[#ECC8AE] transition-colors">Shoulder Bags</Link></li>
+                <li><Link to="/shop?category=sling-bags" className="hover:text-[#ECC8AE] transition-colors">Sling Bags</Link></li>
+                <li><Link to="/shop?category=clutches" className="hover:text-[#ECC8AE] transition-colors">Clutches</Link></li>
+                <li><Link to="/shop?category=travel-bags" className="hover:text-[#ECC8AE] transition-colors">Travel Bags</Link></li>
               </ul>
             </div>
 
             <div>
-              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Client Care</h4>
+              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Customer Care</h4>
               <ul className="space-y-2.5 text-sm text-white/75">
-                <li><Link to="/about" className="hover:text-[#ECC8AE] transition-colors">Our Gifting Craft</Link></li>
-                <li><Link to="/contact" className="hover:text-[#ECC8AE] transition-colors">Concierge Desk</Link></li>
-                <li><Link to="/account" className="hover:text-[#ECC8AE] transition-colors">Track Your Gift</Link></li>
-                <li><Link to="/about#shipping" className="hover:text-[#ECC8AE] transition-colors">Shipping & Returns</Link></li>
+                <li><Link to="/about" className="hover:text-[#ECC8AE] transition-colors">Our Story</Link></li>
+                <li><Link to="/contact" className="hover:text-[#ECC8AE] transition-colors">Contact Us</Link></li>
+                <li><Link to="/account" className="hover:text-[#ECC8AE] transition-colors">Track Your Order</Link></li>
+                <li><Link to="/about#shipping" className="hover:text-[#ECC8AE] transition-colors">Shipping &amp; Returns</Link></li>
+                <li><Link to="/terms" className="hover:text-[#ECC8AE] transition-colors">Terms &amp; Conditions</Link></li>
                 <li><Link to="/admin" className="hover:text-[#ECC8AE] transition-colors">Admin Console</Link></li>
               </ul>
             </div>
 
             <div className="col-span-2 sm:col-span-1">
-              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Address</h4>
+              <h4 className="font-serif text-lg text-[#ECC8AE] mb-4">Store Address</h4>
               <div className="space-y-2.5 text-sm text-white/75">
                 <p className="leading-relaxed">
                   52, Inside Hatipole,<br />
                   Near Bheru Ji Mandir,<br />
-                  Udaipur, Rajasthan.
+                  Udaipur, Rajasthan 313001
                 </p>
                 <p>
                   <a
-                    href="mailto:Classicbags.help@gmail.com"
+                    href={`mailto:${supportEmail}`}
                     className="hover:text-[#ECC8AE] transition-colors break-words"
                   >
-                    Classicbags.help@gmail.com
+                    {supportEmail}
                   </a>
                 </p>
                 <p>
@@ -126,17 +132,17 @@ export function Footer() {
                     href="tel:+916377506704"
                     className="hover:text-[#ECC8AE] transition-colors"
                   >
-                    +91 6377506704
+                    {supportPhone}
                   </a>
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-4 text-xs tracking-wider uppercase text-[#C7765E]">
                   <a
-                    href="https://www.instagram.com/hadiyaraofficial?fqnt=MTVxejZiMnBhNnBrdA%3D%3D&utm_source=qr"
+                    href="https://www.instagram.com/hadiyaraofficial"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-[#ECC8AE] transition-colors"
                   >
-                    Instagram
+                    @hadiyaraofficial
                   </a>
                   <a
                     href="https://chat.whatsapp.com/G9QAnXiLVWr0mIK3Tc1Tci"
@@ -162,14 +168,17 @@ export function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
           <p>
-            © {new Date().getFullYear()} {settings.brandName} · {settings.brandTagline || 'Spread love with gifts'}.
+            © {new Date().getFullYear()} {settings.brandName} · {settings.brandTagline || 'Crafted Bags for Everyday Style'}.{' '}
+            <Link to="/terms" className="underline hover:text-[#ECC8AE]">
+              Terms &amp; Conditions
+            </Link>
           </p>
           <div className="flex flex-wrap items-center gap-3 text-[11px] tracking-wider uppercase text-[#ECC8AE]">
             <span>Razorpay</span>
             <span aria-hidden="true">·</span>
             <span>UPI</span>
             <span aria-hidden="true">·</span>
-            <span>Visa & Mastercard</span>
+            <span>Visa &amp; Mastercard</span>
             <span aria-hidden="true">·</span>
             <span>Cash on Delivery</span>
           </div>

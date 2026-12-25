@@ -18,6 +18,7 @@ import { HomePage } from './pages/HomePage';
 import { OrderConfirmationPage } from './pages/OrderConfirmationPage';
 import { ProductDetailPage } from './pages/ProductDetailPage';
 import { ShopPage } from './pages/ShopPage';
+import { TermsPage } from './pages/TermsPage';
 
 function StorefrontShell({ children }: { children: React.ReactNode }) {
   const location = useLocation();
@@ -59,6 +60,7 @@ export default function App() {
                 <Route path="/account" element={<AccountPage />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/contact" element={<ContactPage />} />
+                <Route path="/terms" element={<TermsPage />} />
                 <Route path="/admin/*" element={<AdminDashboardPage />} />
               </Routes>
             </StorefrontShell>

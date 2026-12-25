@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { doc, serverTimestamp, setDoc } from 'firebase/firestore';
-import { CheckCircle2, Mail, MapPin, Phone } from 'lucide-react';
+import { CheckCircle2, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import { useStore } from '../contexts/StoreContext';
 import { db } from '../lib/firebase';
 
@@ -13,6 +13,11 @@ export function ContactPage() {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+
+  const supportEmail = settings.supportEmail || 'sakinakankroliffdl@gmail.com';
+  const supportPhone = settings.supportPhone || '+91 6377506704';
+  const address =
+    settings.atelierAddress || '52, Inside Hatipole, Near Bheru Ji Mandir, Udaipur, Rajasthan 313001';
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -28,7 +33,7 @@ export function ContactPage() {
       await setDoc(doc(db, 'contactMessages', msgId), {
         name: name.trim().slice(0, 120),
         email: email.trim().slice(0, 200),
-        subject: (subject.trim() || 'Hadiyara Gift Concierge Inquiry').slice(0, 180),
+        subject: (subject.trim() || 'Hadiyara Bag Store Inquiry').slice(0, 180),
         message: message.trim().slice(0, 2000),
         createdAt: serverTimestamp(),
       });
@@ -48,13 +53,13 @@ export function ContactPage() {
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
       <div className="max-w-2xl mb-12">
         <p className="text-xs tracking-[0.2em] uppercase text-[#A65B45] font-medium mb-2">
-          Hadiyara Concierge
+          Hadiyara Customer Care
         </p>
         <h1 className="font-serif text-4xl sm:text-5xl text-[#0A0A0A] mb-4">
-          Bagzone lifestyle
+          Visit or Contact Hadiyara
         </h1>
         <p className="text-sm sm:text-base text-[#4A4A4A] leading-relaxed">
-          Handcrafted bags, structured totes, backpacks, and signature crafted with care
+          Questions about our tote bags, handbags, crossbody slings, travel bags, or your order? Reach our Udaipur team by phone, email, or Instagram.
         </p>
       </div>
 
@@ -63,30 +68,51 @@ export function ContactPage() {
           <div className="flex items-start gap-3.5">
             <MapPin className="w-5 h-5 text-[#C7765E] shrink-0 mt-0.5" />
             <div>
-              <h2 className="font-serif text-xl text-[#0A0A0A]">Address</h2>
-              <p className="text-sm text-[#4A4A4A] mt-1">
-                {settings.atelierAddress || '52, inside hatipole, near bheru ji mandir, udaipur(Raj.) 313001'}
-              </p>
+              <h2 className="font-serif text-xl text-[#0A0A0A]">Store Address</h2>
+              <p className="text-sm text-[#4A4A4A] mt-1">{address}</p>
             </div>
           </div>
 
           <div className="flex items-start gap-3.5">
             <Mail className="w-5 h-5 text-[#C7765E] shrink-0 mt-0.5" />
             <div>
-              <h2 className="font-serif text-xl text-[#0A0A0A]">Concierge Email</h2>
-              <p className="text-sm text-[#4A4A4A] mt-1">{Classicbags.help@gmail.coml}</p>
+              <h2 className="font-serif text-xl text-[#0A0A0A]">Email</h2>
+              <p className="text-sm text-[#4A4A4A] mt-1">
+                <a href={`mailto:${supportEmail}`} className="hover:text-[#C7765E] transition-colors">
+                  {supportEmail}
+                </a>
+              </p>
             </div>
           </div>
 
           <div className="flex items-start gap-3.5">
             <Phone className="w-5 h-5 text-[#C7765E] shrink-0 mt-0.5" />
             <div>
-              <h2 className="font-serif text-xl text-[#0A0A0A]">Telephone</h2>
+              <h2 className="font-serif text-xl text-[#0A0A0A]">Contact Number</h2>
               <p className="text-sm text-[#4A4A4A] mt-1">
-                {settings.supportPhone || '+91 6377506704'}
+                <a href="tel:+916377506704" className="hover:text-[#C7765E] transition-colors">
+                  {supportPhone}
+                </a>
               </p>
               <p className="text-xs text-[#666666] mt-0.5">
                 Monday – Saturday, 10:30 AM – 8:30 PM IST
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3.5">
+            <Instagram className="w-5 h-5 text-[#C7765E] shrink-0 mt-0.5" />
+            <div>
+              <h2 className="font-serif text-xl text-[#0A0A0A]">Instagram</h2>
+              <p className="text-sm text-[#4A4A4A] mt-1">
+                <a
+                  href="https://www.instagram.com/hadiyaraofficial"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#C7765E] transition-colors"
+                >
+                  @hadiyaraofficial
+                </a>
               </p>
             </div>
           </div>
@@ -100,7 +126,7 @@ export function ContactPage() {
                 Message Received
               </h2>
               <p className="text-sm text-[#4A4A4A] max-w-md mx-auto">
-                Thank you for writing to Hadiyara. A gifting advisor will reply to your email shortly.
+                Thank you for writing to Hadiyara. Our team will reply to your email shortly.
               </p>
               <button
                 type="button"
@@ -147,7 +173,7 @@ export function ContactPage() {
                   type="text"
                   value={subject}
                   onChange={(e) => setSubject(e.target.value)}
-                  placeholder="Bespoke gift boxes, order assistance, wedding favours..."
+                  placeholder="Bag sizing, bulk orders, order status, store visit..."
                   className="w-full border border-[#ECC8AE] bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C7765E]"
                 />
               </div>

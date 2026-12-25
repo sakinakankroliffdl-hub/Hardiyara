@@ -67,7 +67,7 @@ export function Navbar() {
                 {settings.brandName}
               </span>
               <span className="text-[7.5px] sm:text-[8.5px] lg:text-[9.5px] tracking-[0.13em] lg:tracking-[0.2em] uppercase text-[#A65B45] font-medium mt-0.5 lg:mt-1 whitespace-nowrap">
-                {(settings.brandTagline || 'Spread love with gifts').toUpperCase()}
+                {(settings.brandTagline || 'Crafted Bags for Everyday Style').toUpperCase()}
               </span>
             </span>
           </Link>
@@ -97,7 +97,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setIsSearchOpen(true)}
-            aria-label="Search gifts and handbags"
+            aria-label="Search bags, totes, and handbags"
             className="p-1.5 sm:p-2 text-[#0A0A0A] hover:text-[#C7765E] transition-colors cursor-pointer"
           >
             <Search className="w-[18px] h-[18px] stroke-[1.6]" />
@@ -149,7 +149,7 @@ export function Navbar() {
                       {settings.brandName}
                     </span>
                     <span className="text-[8px] tracking-[0.18em] uppercase text-[#A65B45] mt-1">
-                      SPREAD LOVE WITH GIFTS
+                      {(settings.brandTagline || 'Crafted Bags for Everyday Style').toUpperCase()}
                     </span>
                   </div>
                 </div>

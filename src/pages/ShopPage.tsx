@@ -159,14 +159,14 @@ export function ShopPage() {
       <div className="pb-8 border-b border-[#ECC8AE] flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
           <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
-            Hadiyara Gift Catalogue
+            Hadiyara Bag Collection
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl font-medium text-[#0A0A0A]">
-            Handbags, Accessories & Gift Boxes
+            Totes, Handbags, Slings &amp; Travel Bags
           </h1>
         </div>
         <p className="text-sm text-[#555555] tabular-nums">
-          Showing {displayedProducts.length} of {filteredProducts.length} gift pieces
+          Showing {displayedProducts.length} of {filteredProducts.length} bags
         </p>
       </div>
 
@@ -184,7 +184,7 @@ export function ShopPage() {
                   : 'bg-white text-[#4A4A4A] border-[#ECC8AE] hover:border-[#C7765E]'
               }`}
             >
-              All Gifts
+              All Bags
             </button>
             {categories.map((cat) => (
               <button
@@ -210,8 +210,8 @@ export function ShopPage() {
                 type="text"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder="Search gifts, bags, occasions..."
-                aria-label="Search gifts"
+                placeholder="Search totes, handbags, slings, clutches..."
+                aria-label="Search bags"
                 className="pl-9 pr-4 py-2 border border-[#ECC8AE] bg-white text-sm text-[#0A0A0A] placeholder:text-[#777777] focus:outline-none focus:border-[#C7765E] w-full sm:w-60"
               />
             </div>
@@ -236,7 +236,7 @@ export function ShopPage() {
         {/* Occasion Filter Row */}
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <span className="text-xs uppercase tracking-wider text-[#555555] mr-1">
-            Occasion:
+            Style:
           </span>
           <button
             type="button"
@@ -247,7 +247,7 @@ export function ShopPage() {
                 : 'border-[#ECC8AE] text-[#4A4A4A] hover:border-[#C7765E]'
             }`}
           >
-            All Occasions
+            All Styles
           </button>
           {GIFT_OCCASIONS.map((occ) => (
             <button

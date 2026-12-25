@@ -40,16 +40,16 @@ export function CartPage() {
       <div className="max-w-3xl mx-auto px-4 py-24 text-center">
         <ShoppingBag className="w-12 h-12 stroke-[1.2] text-[#C7765E] mx-auto mb-5" />
         <h1 className="font-serif text-4xl text-[#0A0A0A] mb-3">
-          Your Gift Bag is Empty
+          Your Shopping Bag is Empty
         </h1>
         <p className="text-sm text-[#555555] mb-8 max-w-md mx-auto">
-          Discover curated handbag gift boxes, leather cardholder & charm duos, and evening clutches ready to celebrate every milestone.
+          Explore structured leather totes, everyday handbags, crossbody slings, evening clutches, and travel bags.
         </p>
         <Link
           to="/shop"
           className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#C7765E] text-white text-xs font-medium tracking-[0.16em] uppercase hover:bg-[#0A0A0A]"
         >
-          Explore Gifts
+          Explore Bags
           <ArrowRight className="w-4 h-4" />
         </Link>
       </div>
@@ -63,7 +63,7 @@ export function CartPage() {
           <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
             Order Review
           </p>
-          <h1 className="font-serif text-4xl text-[#0A0A0A]">Your Gift Bag</h1>
+          <h1 className="font-serif text-4xl text-[#0A0A0A]">Your Shopping Bag</h1>
         </div>
         <Link
           to="/shop"

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Gift, Ribbon, ShieldCheck, Star, Truck } from 'lucide-react';
+import { ArrowRight, PackageCheck, RefreshCw, ShieldCheck, Star, Truck } from 'lucide-react';
 import { HeroSlider } from '../components/HeroSlider';
 import { LuxuryImage } from '../components/LuxuryImage';
 import { ProductCard } from '../components/ProductCard';
@@ -26,30 +26,30 @@ export function HomePage() {
       {/* B. Hero Slider — 6 Editorial Promotional Slides */}
       <HeroSlider />
 
-      {/* C. Shopping & Gifting Benefits */}
+      {/* C. Shopping Benefits */}
       <section className="border-b border-[#ECC8AE] bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {[
               {
-                icon: Gift,
-                title: 'Complimentary Gift Box',
-                desc: 'Every order ships in our peach blush keepsake box with tissue',
+                icon: ShieldCheck,
+                title: 'Crafted Quality',
+                desc: 'Durable full-grain leather, reinforced stitching & brass hardware',
               },
               {
-                icon: Ribbon,
-                title: 'Custom Ribbon & Note',
-                desc: 'Choose satin ribbon shade and include a personal card',
+                icon: PackageCheck,
+                title: 'Dust Bag Included',
+                desc: 'Every bag ships protected in a breathable cotton dust bag',
               },
               {
                 icon: Truck,
-                title: 'Express Gift Delivery',
+                title: 'Express Delivery',
                 desc: `Free insured shipping over ₹${settings.freeShippingThreshold.toLocaleString('en-IN')}`,
               },
               {
-                icon: ShieldCheck,
-                title: 'Heirloom Quality',
-                desc: 'Full-grain leather handbags, silk scarves & brass charms',
+                icon: RefreshCw,
+                title: '14-Day Easy Returns',
+                desc: 'Hassle-free doorstep pickup for unused bags in original packaging',
               },
             ].map((benefit) => {
               const Icon = benefit.icon;
@@ -73,22 +73,22 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* D. Shop by Gift Categories */}
+      {/* D. Shop by Bag Category */}
       <section id="collections" className="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
             <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
-              Curated Keepsakes
+              Curated Silhouettes
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#0A0A0A]">
-              Shop by Gift Categories
+              Shop by Bag Category
             </h2>
           </div>
           <Link
             to="/shop"
             className="text-xs tracking-[0.16em] uppercase text-[#0A0A0A] border-b border-[#C7765E] pb-0.5 hover:text-[#A65B45] transition-colors self-start sm:self-auto"
           >
-            View All Gifts
+            View All Bags
           </Link>
         </div>
 
@@ -116,16 +116,16 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* E. Bestselling Gifts */}
+      {/* E. Bestselling Bags */}
       <section className="py-16 sm:py-20 bg-[#FDF6F0] border-y border-[#ECC8AE]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
-                Most Gifted
+                Most Popular
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#0A0A0A]">
-                Bestselling Gifts & Handbags
+                Bestselling Bags &amp; Handbags
               </h2>
             </div>
             <Link
@@ -155,7 +155,7 @@ export function HomePage() {
         <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-16">
           <div className="max-w-xl text-white">
             <p className="text-xs tracking-[0.22em] uppercase text-[#ECC8AE] font-medium mb-3">
-              Signature Hadiyara Presentation
+              Hadiyara Everyday &amp; Travel Edit
             </p>
             <h2 className="font-serif text-4xl sm:text-5xl font-medium leading-[1.1] mb-4">
               {settings.promoHeadline}
@@ -164,10 +164,10 @@ export function HomePage() {
               {settings.promoSubheadline}
             </p>
             <Link
-              to="/shop?category=gift-boxes"
+              to="/shop?category=travel-bags"
               className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#C7765E] text-white text-xs font-medium tracking-[0.16em] uppercase hover:bg-white hover:text-[#0A0A0A] transition-colors"
             >
-              Shop Gift Boxes
+              Shop Travel &amp; Tote Bags
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -179,7 +179,7 @@ export function HomePage() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
             <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
-              Fresh Gift Releases
+              Latest Bag Releases
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#0A0A0A]">
               New Arrivals
@@ -205,10 +205,10 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-2">
-              Gifting Stories
+              Customer Reviews
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#0A0A0A]">
-              Spread Love with Every Box
+              Carried &amp; Loved Across India
             </h2>
           </div>
 
@@ -256,13 +256,13 @@ export function HomePage() {
           <div className="lg:col-span-6 aspect-[4/3] bg-[#FDF6F0] border border-[#ECC8AE] overflow-hidden">
             <LuxuryImage
               src={settings.storyImageUrl}
-              alt="Hadiyara signature gift wrapping and leather atelier"
+              alt="Hadiyara handcrafted bags studio in Hatipole, Udaipur"
               className="w-full h-full object-cover"
             />
           </div>
           <div className="lg:col-span-6">
             <p className="text-xs tracking-[0.18em] uppercase text-[#A65B45] font-medium mb-3">
-              The Hadiyara Gifting Ritual
+              Hatipole, Udaipur Craftsmanship
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#0A0A0A] mb-5">
               {settings.storyHeadline}

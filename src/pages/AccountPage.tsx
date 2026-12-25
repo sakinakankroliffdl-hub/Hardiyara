@@ -117,7 +117,7 @@ export function AccountPage() {
           Welcome to Hadiyara
         </h1>
         <p className="text-sm text-[#4A4A4A] mb-8 leading-relaxed">
-          Sign in with Google to view your gift orders, track deliveries, and sync your saved wishlist across devices.
+          Sign in with Google to view your bag orders, track deliveries, and sync your saved wishlist across devices.
         </p>
         <button
           type="button"
@@ -212,7 +212,7 @@ export function AccountPage() {
         <div className="lg:col-span-8 space-y-5">
           <h2 className="font-serif text-2xl text-[#0A0A0A] flex items-center gap-2">
             <Package className="w-5 h-5 text-[#C7765E]" />
-            Your Gift Orders
+            Your Orders
           </h2>
 
           {ordersLoading ? (
@@ -226,7 +226,7 @@ export function AccountPage() {
                 to="/shop"
                 className="inline-block px-6 py-2.5 bg-[#C7765E] text-white text-xs uppercase tracking-widest hover:bg-[#0A0A0A]"
               >
-                Explore Gifts
+                Explore Bags
               </Link>
             </div>
           ) : (
@@ -306,7 +306,7 @@ export function AccountPage() {
         </h2>
         {wishlistedProducts.length === 0 ? (
           <p className="text-sm text-[#555555]">
-            Tap the heart icon on any handbag or gift set to keep it in your personal shortlist.
+            Tap the heart icon on any bag to keep it in your personal shortlist.
           </p>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
