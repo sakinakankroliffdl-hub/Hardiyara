@@ -15,7 +15,7 @@ export function ContactPage() {
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const supportEmail = settings.supportEmail || 'sakinakankroliffdl@gmail.com';
-  const supportPhone = settings.supportPhone || '+91 6377506704';
+  const supportPhone = settings.supportPhone || '+91 9828127252';
   const address =
     settings.atelierAddress || '52, Inside Hatipole, Near Bheru Ji Mandir, Udaipur, Rajasthan 313001';
 
